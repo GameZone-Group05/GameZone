@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GameZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GameZone</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="games.html">Games</a> | 
+            <a href="suggest.html">Suggest a Game</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Suggest a Game</h2>
+        <p>Both fields are required.</p>
+        <form action="process.php" method="POST" novalidate>
+            <label for="name">Your name:</label>
+            <input id="name" name="name" required>
+            <label for="game">Game name:</label>
+            <input id="game" name="game" required>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer>Group 05 - GameZone</footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #eeeeee; margin: 0; color: #222; }
+header, footer { background: #24354b; color: white; text-align: center; padding: 15px; }
+nav a { color: white; margin: 10px; }
+main { max-width: 800px; margin: 20px auto; background: white; padding: 20px; min-height: 280px; }
+input, button { padding: 8px; margin: 6px; }
+button { background: #24354b; color: white; border: none; cursor: pointer; }
+form label, form input { display: block; }
+.game { border: 1px solid #ccc; padding: 8px; margin-top: 8px; }
+.game h3, .game p { margin: 3px; }
+.error { color: #b00020; }
+.success { color: green; }

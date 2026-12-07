@@ -1,0 +1,33 @@
+
+[
+    {
+        "name": "EA Sports FC 26",
+        "genre": "Sports",
+        "platform": "PlayStation"
+    },
+    {
+        "name": "GTA V",
+        "genre": "Action",
+        "platform": "PC"
+    },
+    {
+        "name": "Fortnite",
+        "genre": "Battle Royale",
+        "platform": "PC"
+    },
+    {
+        "name": "Minecraft",
+        "genre": "Sandbox",
+        "platform": "Xbox"
+    },
+    {
+        "name": "Rocket League",
+        "genre": "Sports",
+        "platform": "PlayStation"
+    },
+    {
+        "name": "Valorant",
+        "genre": "Shooter",
+        "platform": "PC"
+    }
+]

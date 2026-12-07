@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GameZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GameZone</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="games.html">Games</a> | 
+            <a href="suggest.html">Suggest a Game</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Game Catalog</h2>
+        <label for="search">Search by name:</label> 
+        <input id="search" oninput="showGames()">
+        <button onclick="clearSearch()">Clear</button>
+        <div id="games"></div>
+    </main>
+    <footer>Group 05 - GameZone</footer>
+    <script src="script.js"></script>
+</body>
+</html>
