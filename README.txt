@@ -20,3 +20,10 @@ Run instructions:
 6. Test Games search and Clear. Test the form with both fields and with a missing field.
 7. Stop server with Ctrl+C.
 No database is needed; suggestions are not saved.
+
+GitHub Repository:
+https://github.com/GameZone-Group05/GameZone
+
+Live Website:
+https://gamezone-group05.infinityfreeapp.com/
+
